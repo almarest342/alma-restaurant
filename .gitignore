@@ -1,0 +1,3 @@
+node_modules/
+.snapshot
+.DS_Store

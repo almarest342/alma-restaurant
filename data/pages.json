@@ -1,0 +1,122 @@
+[
+  {
+    "site": "restaurant",
+    "url": "https://almarestaurant.ru/",
+    "title": "Альма — ресторан современной кухни в Москве | Научная долина МГУ",
+    "file": "pages/restaurant/home.md"
+  },
+  {
+    "site": "restaurant",
+    "url": "https://almarestaurant.ru/eng",
+    "title": "Alma — Modern Restaurant in Moscow | MSU Science Valley",
+    "file": "pages/restaurant/eng.md"
+  },
+  {
+    "site": "restaurant",
+    "url": "https://almarestaurant.ru/mainmenu",
+    "title": "Меню — ресторан Альма | Научная долина МГУ",
+    "file": "pages/restaurant/mainmenu.md"
+  },
+  {
+    "site": "restaurant",
+    "url": "https://almarestaurant.ru/news",
+    "title": "Новости и пресса о ресторане «Альма» — РБК, Афиша, Chef.ru",
+    "file": "pages/restaurant/news.md"
+  },
+  {
+    "site": "restaurant",
+    "url": "https://almarestaurant.ru/privacy",
+    "title": "Политика конфиденциальности",
+    "file": "pages/restaurant/privacy.md"
+  },
+  {
+    "site": "restaurant",
+    "url": "https://almarestaurant.ru/privacyeng",
+    "title": "Privacy policy",
+    "file": "pages/restaurant/privacyeng.md"
+  },
+  {
+    "site": "restaurant",
+    "url": "https://almarestaurant.ru/rus/main",
+    "title": "Альма",
+    "file": "pages/restaurant/rus-main.md"
+  },
+  {
+    "site": "events",
+    "url": "https://events.almarestaurant.ru/",
+    "title": "Альма — банкеты и мероприятия в Москве | Научная долина МГУ",
+    "file": "pages/events/home.md"
+  },
+  {
+    "site": "events",
+    "url": "https://events.almarestaurant.ru/eng",
+    "title": "Alma — Banquets & Events in Moscow | MSU Science Valley",
+    "file": "pages/events/eng.md"
+  },
+  {
+    "site": "events",
+    "url": "https://events.almarestaurant.ru/wedding",
+    "title": "Свадьба в ресторане «Альма» в Москве | Залы до 250 гостей",
+    "file": "pages/events/wedding.md"
+  },
+  {
+    "site": "events",
+    "url": "https://events.almarestaurant.ru/corporate",
+    "title": "Корпоратив в ресторане «Альма» | Фуршеты и банкеты в Москве",
+    "file": "pages/events/corporate.md"
+  },
+  {
+    "site": "events",
+    "url": "https://events.almarestaurant.ru/banquet",
+    "title": "Банкетный зал «Альма» в Москве | Семейные праздники и события",
+    "file": "pages/events/banquet.md"
+  },
+  {
+    "site": "events",
+    "url": "https://events.almarestaurant.ru/rent",
+    "title": "Аренда банкетного зала в Москве — ресторан «Альма» | МГУ",
+    "file": "pages/events/rent.md"
+  },
+  {
+    "site": "events",
+    "url": "https://events.almarestaurant.ru/business",
+    "title": "Бизнес-мероприятия в «Альме» | Конференции, обеды, кофе-брейки",
+    "file": "pages/events/business.md"
+  },
+  {
+    "site": "events",
+    "url": "https://events.almarestaurant.ru/privacy",
+    "title": "Политика конфиденциальности",
+    "file": "pages/events/privacy.md"
+  },
+  {
+    "site": "businessevent",
+    "url": "https://businessevent.almarestaurant.ru/",
+    "title": "Альма — корпоративные мероприятия",
+    "file": "pages/businessevent/home.md"
+  },
+  {
+    "site": "businessevent",
+    "url": "https://businessevent.almarestaurant.ru/privacy.html",
+    "title": "Политика конфиденциальности — Альма",
+    "file": "pages/businessevent/privacy.md"
+  },
+  {
+    "site": "technopark",
+    "url": "https://almatechnopark.ru/",
+    "title": "Мероприятия в ресторане Альма · Сколково",
+    "file": "pages/technopark/home.md"
+  },
+  {
+    "site": "technopark",
+    "url": "https://almatechnopark.ru/celebration.html",
+    "title": "Праздники в ресторане Альма · Сколково",
+    "file": "pages/technopark/celebration.md"
+  },
+  {
+    "site": "technopark",
+    "url": "https://almatechnopark.ru/privacy.html",
+    "title": "Политика конфиденциальности — Альма",
+    "file": "pages/technopark/privacy.md"
+  }
+]

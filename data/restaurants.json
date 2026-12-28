@@ -1,0 +1,47 @@
+[
+  {
+    "label": "Ресторан в Научной долине МГУ",
+    "site": "restaurant",
+    "url": "https://almarestaurant.ru/",
+    "address": "Раменский бульвар, 1",
+    "links": [
+      "tel:+79039691525",
+      "https://t.me/almarestmsk",
+      "mailto:alma.rest2024@gmail.com",
+      "https://t.me/+79039691525"
+    ]
+  },
+  {
+    "label": "Банкеты и мероприятия",
+    "site": "events",
+    "url": "https://events.almarestaurant.ru/",
+    "address": "Раменский бульвар, 1",
+    "links": [
+      "https://t.me/Restoran_Alma",
+      "tel:79686811311",
+      "mailto:alma.rest2024@gmail.com"
+    ]
+  },
+  {
+    "label": "Деловые мероприятия",
+    "site": "businessevent",
+    "url": "https://businessevent.almarestaurant.ru/",
+    "address": "Раменский бульвар, 1",
+    "links": [
+      "tel:+79039691525",
+      "https://t.me/Restoran_Alma",
+      "mailto:alma.rest2024@gmail.com"
+    ]
+  },
+  {
+    "label": "Альма в Сколково",
+    "site": "technopark",
+    "url": "https://almatechnopark.ru/",
+    "address": "Большой бульвар, 42, стр. 1",
+    "links": [
+      "tel:79037968744",
+      "https://t.me/Restoran_Alma",
+      "mailto:Alma.skolkovo@gmail.com"
+    ]
+  }
+]
