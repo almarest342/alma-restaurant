@@ -68,6 +68,8 @@ RUS
 
 ENG
 
+Забронировать стол
+
 Telegram
 
 Max
@@ -1239,6 +1241,8 @@ RUS
 
 ENG
 
+Забронировать стол
+
 Telegram
 
 Max
@@ -1364,6 +1368,8 @@ ENG
 RUS
 
 ENG
+
+Забронировать стол
 
 Telegram
 
@@ -1638,6 +1644,8 @@ ENG
 RUS
 
 ENG
+
+Забронировать стол
 
 Telegram
 
@@ -2146,6 +2154,8 @@ ENG
 RUS
 
 ENG
+
+Забронировать стол
 
 Telegram
 

@@ -489,6 +489,8 @@ RUS
 
 ENG
 
+Забронировать стол
+
 Telegram
 
 Max
